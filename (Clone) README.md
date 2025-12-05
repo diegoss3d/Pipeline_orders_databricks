@@ -1,4 +1,4 @@
-![pipeline.jpg](./pipeline.jpg "pipeline.jpg")
+Pipeline Databricks de estudo:
 
 Pipeline de dados Databricks com 3 domínios de negócio envolvidos;
 
